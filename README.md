@@ -39,4 +39,4 @@ mvn package
 
 3. Open `http://localhost:8080/<context>/api/users`.
 
-4. Run `mvn test` to run `UserDaoTest` against the same database.
+4. Run `mvn test` to run `UserDaoTest`. It uses the database configured in step 1, so MySQL must be running.
